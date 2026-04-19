@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Logo Options — Rakesh Korumilli</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@1,9..144,300&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'DM Sans', system-ui, sans-serif;
+      background: #F0EDE8;
+      color: #1A1918;
+      -webkit-font-smoothing: antialiased;
+      min-height: 100vh;
+    }
+
+    .page-header {
+      padding: 4rem 3rem 2rem;
+    }
+    .page-header h1 {
+      font-family: 'Fraunces', Georgia, serif;
+      font-style: italic;
+      font-weight: 300;
+      font-size: 1.5rem;
+      color: #1A1918;
+    }
+    .page-header p {
+      font-size: 0.825rem;
+      color: #8A8785;
+      margin-top: 0.4rem;
+      letter-spacing: 0.02em;
+    }
+
+    /* Option section */
+    .option {
+      padding: 0 3rem 5rem;
+    }
+
+    .option-label {
+      font-size: 0.68rem;
+      font-weight: 600;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: #C17A2B;
+      margin-bottom: 1.5rem;
+      display: block;
+    }
+
+    .option-desc {
+      font-size: 0.85rem;
+      color: #4A4845;
+      margin-bottom: 2rem;
+      max-width: 480px;
+      line-height: 1.65;
+    }
+
+    /* Preview grid: white + dark side by side */
+    .preview-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2px;
+      border-radius: 10px;
+      overflow: hidden;
+      max-width: 900px;
+      box-shadow: 0 8px 40px rgba(0,0,0,0.12);
+    }
+
+    @media (max-width: 600px) {
+      .preview-grid { grid-template-columns: 1fr; }
+      .option, .page-header { padding-left: 1.5rem; padding-right: 1.5rem; }
+    }
+
+    .preview-panel {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      justify-content: center;
+      padding: 3.5rem;
+      min-height: 180px;
+    }
+
+    .preview-panel--light {
+      background: #FFFFFF;
+    }
+
+    .preview-panel--dark {
+      background: #0B0B0A;
+    }
+
+    .preview-bg-label {
+      font-size: 0.65rem;
+      font-weight: 500;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      margin-top: 1.5rem;
+    }
+    .preview-panel--light .preview-bg-label { color: #C8C4BE; }
+    .preview-panel--dark  .preview-bg-label { color: rgba(255,255,255,0.2); }
+
+    /* ── SVG INLINE STYLES ── */
+    /* Light panel: natural colors */
+    .on-light .l-name,
+    .on-light .l-first { fill: #1A1918; }
+    .on-light .l-dark   { fill: #1A1918; }
+    .on-light .l-amber,
+    .on-light .l-last   { fill: #C17A2B; }
+    .on-light .l-sub    { fill: #8A8785; }
+    .on-light .l-rule   { stroke: #C17A2B; }
+
+    /* Dark panel: flip text to white, keep amber */
+    .on-dark .l-name,
+    .on-dark .l-first { fill: #FFFFFF; }
+    .on-dark .l-dark   { fill: #FFFFFF; }
+    .on-dark .l-amber,
+    .on-dark .l-last   { fill: #C17A2B; }
+    .on-dark .l-sub    { fill: rgba(255,255,255,0.4); }
+    .on-dark .l-rule   { stroke: #C17A2B; }
+
+    .logo-svg {
+      max-width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    hr.divider {
+      border: none;
+      border-top: 1px solid #E2DED8;
+      margin: 0 3rem;
+    }
+  </style>
+</head>
+<body>
+
+  <header class="page-header">
+    <h1>Logo Options</h1>
+    <p>Rakesh Korumilli &nbsp;·&nbsp; Both options shown on white and dark backgrounds</p>
+  </header>
+
+  <!-- ══ OPTION 1 ══ -->
+  <section class="option">
+    <span class="option-label">Option 1 — Mark + Wordmark</span>
+    <p class="option-desc">
+      A three-bar geometric mark (ascending bars = growth, metrics, execution) paired with a serif italic wordmark and tracked-caps descriptor. Minimal and modern — the mark works as a standalone icon at small sizes.
+    </p>
+    <div class="preview-grid">
+
+      <div class="preview-panel preview-panel--light">
+        <!-- Logo V1 inline SVG — light variant -->
+        <svg class="logo-svg on-light" width="360" height="68" viewBox="0 0 360 68" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Rakesh Korumilli logo">
+          <rect class="l-dark"  x="0"  y="38" width="11" height="20" rx="2"/>
+          <rect class="l-dark"  x="15" y="26" width="11" height="32" rx="2"/>
+          <rect class="l-amber" x="30" y="32" width="11" height="26" rx="2"/>
+          <text class="l-name" x="60" y="40"
+            font-family="'Fraunces', Georgia, 'Times New Roman', serif"
+            font-style="italic" font-weight="300" font-size="27">Rakesh Korumilli</text>
+          <text class="l-sub" x="61" y="56"
+            font-family="'DM Sans', system-ui, sans-serif"
+            font-weight="400" font-size="9" letter-spacing="2.2">PRODUCT · ENTREPRENEUR · INVESTOR</text>
+        </svg>
+        <span class="preview-bg-label">On white</span>
+      </div>
+
+      <div class="preview-panel preview-panel--dark">
+        <!-- Logo V1 inline SVG — dark variant -->
+        <svg class="logo-svg on-dark" width="360" height="68" viewBox="0 0 360 68" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Rakesh Korumilli logo">
+          <rect class="l-dark"  x="0"  y="38" width="11" height="20" rx="2"/>
+          <rect class="l-dark"  x="15" y="26" width="11" height="32" rx="2"/>
+          <rect class="l-amber" x="30" y="32" width="11" height="26" rx="2"/>
+          <text class="l-name" x="60" y="40"
+            font-family="'Fraunces', Georgia, 'Times New Roman', serif"
+            font-style="italic" font-weight="300" font-size="27">Rakesh Korumilli</text>
+          <text class="l-sub" x="61" y="56"
+            font-family="'DM Sans', system-ui, sans-serif"
+            font-weight="400" font-size="9" letter-spacing="2.2">PRODUCT · ENTREPRENEUR · INVESTOR</text>
+        </svg>
+        <span class="preview-bg-label">On dark</span>
+      </div>
+
+    </div>
+  </section>
+
+  <hr class="divider">
+
+  <!-- ══ OPTION 2 ══ -->
+  <section class="option" style="padding-top: 4rem;">
+    <span class="option-label">Option 2 — Typographic</span>
+    <p class="option-desc">
+      Pure letterforms — no icon. "Rakesh" in large editorial italic serif, an amber rule, then "KORUMILLI" in wide-tracked caps in amber. The contrast between the flowing first name and the rigid surname creates tension and character. Distinctive at every size.
+    </p>
+    <div class="preview-grid">
+
+      <div class="preview-panel preview-panel--light">
+        <!-- Logo V2 inline SVG — light variant -->
+        <svg class="logo-svg on-light" width="220" height="108" viewBox="0 0 220 108" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Rakesh Korumilli typographic logo">
+          <text class="l-first" x="2" y="72"
+            font-family="'Fraunces', Georgia, 'Times New Roman', serif"
+            font-style="italic" font-weight="300" font-size="62">Rakesh</text>
+          <line class="l-rule" x1="2" y1="83" x2="182" y2="83" stroke-width="2" stroke-linecap="round"/>
+          <text class="l-last" x="4" y="101"
+            font-family="'DM Sans', system-ui, sans-serif"
+            font-weight="600" font-size="13" letter-spacing="9">KORUMILLI</text>
+        </svg>
+        <span class="preview-bg-label">On white</span>
+      </div>
+
+      <div class="preview-panel preview-panel--dark">
+        <!-- Logo V2 inline SVG — dark variant -->
+        <svg class="logo-svg on-dark" width="220" height="108" viewBox="0 0 220 108" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Rakesh Korumilli typographic logo">
+          <text class="l-first" x="2" y="72"
+            font-family="'Fraunces', Georgia, 'Times New Roman', serif"
+            font-style="italic" font-weight="300" font-size="62">Rakesh</text>
+          <line class="l-rule" x1="2" y1="83" x2="182" y2="83" stroke-width="2" stroke-linecap="round"/>
+          <text class="l-last" x="4" y="101"
+            font-family="'DM Sans', system-ui, sans-serif"
+            font-weight="600" font-size="13" letter-spacing="9">KORUMILLI</text>
+        </svg>
+        <span class="preview-bg-label">On dark</span>
+      </div>
+
+    </div>
+  </section>
+
+</body>
+</html>

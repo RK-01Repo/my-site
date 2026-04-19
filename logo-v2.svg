@@ -1,0 +1,21 @@
+<svg width="220" height="108" viewBox="0 0 220 108" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@1,9..144,300&amp;family=DM+Sans:wght@600&amp;display=swap');
+      .l-first   { font-family: 'Fraunces', Georgia, 'Times New Roman', serif; font-style: italic; font-weight: 300; font-size: 62px; fill: #1A1918; }
+      .l-last    { font-family: 'DM Sans', system-ui, -apple-system, sans-serif; font-weight: 600; font-size: 13px; fill: #C17A2B; letter-spacing: 9px; }
+      .l-rule    { stroke: #C17A2B; stroke-width: 2; stroke-linecap: round; }
+    </style>
+  </defs>
+
+  <!-- First name: large editorial italic serif -->
+  <text class="l-first" x="2" y="72">Rakesh</text>
+
+  <!-- Amber rule — aligns to approximate text width -->
+  <line class="l-rule" x1="2" y1="83" x2="182" y2="83"/>
+
+  <!-- Surname: wide-tracked all-caps, amber -->
+  <!-- Note: trailing letter-spacing adds ~9px after last char, so text may
+       appear slightly shorter than the rule — intentional subtle asymmetry -->
+  <text class="l-last" x="4" y="101">KORUMILLI</text>
+</svg>
